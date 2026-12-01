@@ -1,0 +1,15 @@
+const name = "Marvin";
+let age = 20;
+const country = "Kenya";
+let learningGoal = "Study and become a full stack developer";
+console.log(name);
+console.log(age);
+console.log(country);
+console.log(learningGoal);
+age = 21;
+learningGoal = "Full-Stack Developer";
+console.log(age);
+console.log(learningGoal);
+console.log(typeofname);
+console.log(typeofage);
+console.log(typeofcountry);
