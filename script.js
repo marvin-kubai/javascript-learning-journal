@@ -10,3 +10,11 @@ console.log("javascritpt makes websites interactive");
 console.log("am mastering this");
 console.log("javascript is simple");
 console.log("java is different from javascript");
+let firstNumber = 20;
+let secondNumber = 10;
+
+const calculatorName = "Smart Calculator";
+
+console.log(typeof firstNumber);
+console.log(typeof secondNumber);
+console.log(typeof calculatorName);
